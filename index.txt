@@ -55,7 +55,7 @@ page:3350
   tag: p-22
 page:3349
   date: 2026-12-14
-  desc: Zara: Oh, I guess she doesn't trust you!
+  desc: Gamma: Oh, I guess she doesn't trust you!
   tag: Cat
   tag: Gamma
   tag: School
