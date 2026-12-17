@@ -38,9 +38,24 @@
 ;
 baseurl: https://www.gunnerkrigg.com/?p={0}
 ;
+page:3350
+  date: 2026-12-16
+  desc: Zara: I'm the only one that will be able to make sure both of you are safe!
+  note: Zara's words become fuzzy and obscured, while the Kat Cat emanates distorted purr(?) bubbles. Zimmy is listening to the Cat and puzzled...
+  tag: Cat
+  tag: DistortedSpeech
+  tag: FuzzedSpeech
+  tag: Gamma
+  tag: School
+  tag: Zara
+  tag: Zimmy
+  tag: fx-HEARMARK
+  tag: fx-QMARK
+  tag: ch-103
+  tag: p-22
 page:3349
   date: 2026-12-14
-  desc: Gamma: Oh, I guess she doesn't trust you!
+  desc: Zara: Oh, I guess she doesn't trust you!
   tag: Cat
   tag: Gamma
   tag: School
